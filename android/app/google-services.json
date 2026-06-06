@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "634014522915",
+    "project_id": "diario-livros",
+    "storage_bucket": "diario-livros.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:634014522915:android:b4b2e659ffae20bfce9b96",
+        "android_client_info": {
+          "package_name": "com.example.diario_livros"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBN2FNP-KE58EOcerPT3X2fLVxWswWOCPs"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
